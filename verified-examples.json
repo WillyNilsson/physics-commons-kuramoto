@@ -1,0 +1,53 @@
+{
+  "873": {
+    "sha256": {
+      "graph.txt": "6a6e8e4cab6db2a5f0ea42a4e8ccf2a0cd9d3b3bdf0464366d2ec16fff705d7f",
+      "theta.txt": "1287c94a701512d863b7a421f156515644fd547a66eb4124b7c00ac61f67c4cb"
+    },
+    "verdict": {
+      "valid": true,
+      "level": "A",
+      "milestone": "L1",
+      "score": 19.7718,
+      "mu": "600/872",
+      "n": 873,
+      "delta": 600,
+      "records_version": "925e36fd4b7b",
+      "message": "certified strictly stable non-synchronous equilibrium: n=873, delta=600, mu=600/872=0.6880734; lambda_min(H_red) >= 1.5846e-04, |grad| <= 2.22e-48, unique equilibrium within r=2.81e-44, max phase distance 3.140; score 19.7718; using built-in records (records file not present); records version 925e36fd4b7b; factorization 1 4s; refined centre: |grad| <= 2.224e-48, moved 3.3e-13; lambda_min estimate 3.1696e-04; shift 1.5848e-04: rounding bound 1.85e-08, entry bound 1.70e-11, lambda0 1.5846e-04; total 9s"
+    }
+  },
+  "1477": {
+    "sha256": {
+      "graph.txt": "397d66090343f69e9e386e93b7fe5679b2a25339cadbcea98f71a6da351bcd29",
+      "theta.txt": "54ca29359debd29dc50a82894d1e6daaa913085a1c02c041b3cfa77519ffce70"
+    },
+    "verdict": {
+      "valid": true,
+      "level": "A",
+      "milestone": "L1",
+      "score": 23.7601,
+      "mu": "1018/1476",
+      "n": 1477,
+      "delta": 1018,
+      "records_version": "925e36fd4b7b",
+      "message": "certified strictly stable non-synchronous equilibrium: n=1477, delta=1018, mu=1018/1476=0.6897019; lambda_min(H_red) >= 1.0389e-04, |grad| <= 2.14e-46, unique equilibrium within r=4.12e-42, max phase distance 3.141; score 23.7601; using built-in records (records file not present); records version 925e36fd4b7b; factorization 1 14s; refined centre: |grad| <= 2.139e-46, moved 1.6e-13; lambda_min estimate 2.0795e-04; shift 1.0398e-04: rounding bound 8.97e-08, entry bound 4.66e-11, lambda0 1.0389e-04; total 26s"
+    }
+  },
+  "3787": {
+    "sha256": {
+      "graph.txt": "1591ecba47d1dd29eaae1a7015a019653fb247f1aa13525c09471f9721706819",
+      "theta.txt": "d6af7a9f2fa25acbf61bf0e74184648550f5794f17d5138cadfeffdbd80aeb77"
+    },
+    "verdict": {
+      "valid": true,
+      "level": "A",
+      "milestone": "L1",
+      "score": 28.1514,
+      "mu": "2618/3786",
+      "n": 3787,
+      "delta": 2618,
+      "records_version": "925e36fd4b7b",
+      "message": "certified strictly stable non-synchronous equilibrium: n=3787, delta=2618, mu=2618/3786=0.6914950; lambda_min(H_red) >= 7.1949e-05, |grad| <= 4.99e-50, unique equilibrium within r=1.39e-45, max phase distance 3.142; score 28.1514; using built-in records (records file not present); records version 925e36fd4b7b; factorization 1 182s; refined centre: |grad| <= 4.990e-50, moved 5.0e-13; lambda_min estimate 1.4693e-04; shift 7.3464e-05: rounding bound 1.51e-06, entry bound 2.95e-10, lambda0 7.1949e-05; total 374s"
+    }
+  }
+}
